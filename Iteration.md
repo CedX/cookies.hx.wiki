@@ -5,17 +5,17 @@ You can go through all key/value pairs contained using a `for` loop:
 import cookies.CookieStore;
 
 function main() {
-	final cookieStore = new CookieStore();
-	cookieStore.set("foo", "bar");
-	cookieStore.set("bar", "baz");
-	cookieStore.set("baz", "qux");
+  final cookieStore = new CookieStore();
+  cookieStore.set("foo", "bar");
+  cookieStore.set("bar", "baz");
+  cookieStore.set("baz", "qux");
 
-	for (key => value in cookieStore) {
-		trace('$key => $value');
-		// Round 1: "foo => bar"
-		// Round 2: "bar => baz"
-		// Round 3: "baz => qux"
-	}
+  for (key => value in cookieStore) {
+    trace('$key => $value');
+    // Round 1: "foo => bar"
+    // Round 2: "bar => baz"
+    // Round 3: "baz => qux"
+  }
 }
 ```
 
@@ -27,18 +27,18 @@ If you have configured the instance to use a [key prefix](Key-prefix), the itera
 import cookies.CookieStore;
 
 function main() {
-	final cookieStore = new CookieStore();
-	cookieStore.set("foo", "bar");
-	cookieStore.set("prefix:bar", "baz");
+  final cookieStore = new CookieStore();
+  cookieStore.set("foo", "bar");
+  cookieStore.set("prefix:bar", "baz");
 
-	final prefixedCookieStore = new CookieStore({keyPrefix: "prefix:"});
-	prefixedCookieStore.set("baz", "qux");
+  final prefixedCookieStore = new CookieStore({keyPrefix: "prefix:"});
+  prefixedCookieStore.set("baz", "qux");
 
-	for (key => value in prefixedCookieStore) {
-		trace('$key => $value');
-		// Round 1: "bar => baz"
-		// Round 2: "baz => qux"
-	}
+  for (key => value in prefixedCookieStore) {
+    trace('$key => $value');
+    // Round 1: "bar => baz"
+    // Round 2: "baz => qux"
+  }
 }
 ```
 
