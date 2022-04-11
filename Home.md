@@ -18,3 +18,4 @@ For detailed instructions, see the [installation guide](Installation).
 ## See also
 - [API reference](https://cedx.github.io/cookies.hx)
 - [Haxelib package](https://lib.haxe.org/p/cookies)
+- [Code coverage](https://coveralls.io/github/cedx/cookies.hx)
