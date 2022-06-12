@@ -11,6 +11,7 @@ For detailed instructions, see the [installation guide](Installation).
 
 ## Usage
 - [Programming interface](Programming-interface)
+- [Cookie options](Cookie-options)
 - [Key prefix](Key-prefix)
 - [Iteration](Iteration)
 - [Events](Events)
