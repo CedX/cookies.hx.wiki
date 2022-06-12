@@ -1,4 +1,4 @@
-The `CookieStore` class is iterable: it implements the [`KeyValueIterable<String, String>`](https://api.haxe.org/KeyValueIterable.html) protocol.
+The [`CookieStore`](Programming-interface) class is iterable: it implements the [`KeyValueIterable<String, String>`](https://api.haxe.org/KeyValueIterable.html) protocol.
 You can go through all key/value pairs contained using a `for` loop:
 
 ```haxe
@@ -31,10 +31,10 @@ function main() {
   cookieStore.set("foo", "bar");
   cookieStore.set("prefix:bar", "baz");
 
-  final prefixedCookieStore = new CookieStore({keyPrefix: "prefix:"});
-  prefixedCookieStore.set("baz", "qux");
+  final prefixedStore = new CookieStore({keyPrefix: "prefix:"});
+  prefixedStore.set("baz", "qux");
 
-  for (key => value in prefixedCookieStore) {
+  for (key => value in prefixedStore) {
     trace('$key => $value');
     // Round 1: "bar => baz"
     // Round 2: "baz => qux"
