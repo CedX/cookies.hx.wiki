@@ -17,6 +17,6 @@ For detailed instructions, see the [installation guide](Installation).
 - [Events](Events)
 
 ## See also
-- [API reference](https://cedx.github.io/cookies.hx)
+- [API reference](https://docs.belin.io/cookies.hx)
 - [Haxelib package](https://lib.haxe.org/p/cookies)
 - [Code coverage](https://app.codecov.io/gh/cedx/cookies.hx)
